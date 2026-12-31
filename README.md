@@ -21,8 +21,7 @@ Este plugin de Virtuemart 3.x implementa el [SDK REST de PHP de Webpay](https://
 
 ## Instalación del plugin para un comercio
 
-El manual de instalación para el usuario final se encuentra disponible [acá](docs/INSTALLATION.md) o en PDF [acá](https://github.com/TransbankDevelopers/transbank-plugin-virtuemart-webpay/raw/master/docs/INSTALLATION.pdf
-)
+El manual de instalación para el usuario final se encuentra disponible [acá](docs/INSTALLATION.md) o en PDF [acá](docs/INSTALLATION.pdf)
 
 ## Desarrollo
 
