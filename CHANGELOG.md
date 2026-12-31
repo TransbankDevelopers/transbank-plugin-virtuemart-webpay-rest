@@ -4,6 +4,24 @@ Todos los cambios notables a este proyecto serán documentados en este archivo.
 El formato está basado en [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 y este proyecto adhiere a [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [2.1.0] - 2026-12-31
+### Added
+- Se refuerza el tratamiento de la información que se muestra en el panel de administración.
+- Se normaliza el monto del pedido a un valor entero al iniciar la transacción con Webpay.
+- Se mejora la trazabilidad de la conexión con Joomla, de la configuración del plugin y del SDK de Webpay.
+
+### Changed
+- Se reemplaza la librería de manejo de logs del plugin por Monolog.
+- Se ajustan los permisos del directorio de logs.
+- Se alinean los métodos de pago del plugin con el contrato esperado por VirtueMart.
+- Se mejora el cierre de la aplicación Joomla en la confirmación de pedidos.
+- Se corrige la ruta del logo de Webpay para que funcione en cualquier instalación de Joomla.
+
+### Deleted
+- Se elimina el panel de información de PHP del panel de diagnóstico administrativo.
+- Se elimina la funcionalidad de listado y descarga de logs desde el panel de administración, junto con su configuración de retención (activar o desactivar el registro, días y peso máximo). El manejo del archivo de log ahora lo realiza Monolog.
+- Se elimina la generación en PDF del documento de diagnóstico.
+
 ## [2.0.0] - 2022-03-10
 ### Fixed
 - Se corrige error en la generación de documentos delivery note e invoices.

@@ -9,6 +9,8 @@ Esta versión utiliza un API REST para comunicarse con transbank.
 
 Debes tener instalado previamente Virtuemart.
 
+Se requiere PHP 7.1 o superior (versiones 7.x).
+
 Habilitar los siguientes módulos / extensiones para PHP:
 - ext-curl
 - ext-json
@@ -85,7 +87,7 @@ Para el ambiente de Integración, puedes utilizar las siguientes credenciales pa
 
 1. Guardar los cambios presionando el botón [Guardar]
 
-2. Además, puedes generar un documento de diagnóstico en caso que Transbank te lo pida. Para ello, haz click en el botón "Información" ahí podrás descargar un pdf.
+2. Además, puedes generar un documento de diagnóstico en caso que Transbank te lo pida. Para ello, haz click en el botón "Información", donde podrás revisar el diagnóstico y los últimos registros.
 
   ![Paso 9](img/paso9.png)
 
